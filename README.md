@@ -1,5 +1,5 @@
 # Student Performance ML
-Educational alternative target: test preparation course completion, not race/ethnicity. Instructor approval is not established.
+Target: race/ethnicity group predicted from math, reading, and writing exam scores.
 Dataset: https://www.kaggle.com/datasets/spscientist/students-performance-in-exams
 
 ## Local setup (macOS)
