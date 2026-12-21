@@ -1,0 +1,5 @@
+Accuracy: 0.62
+Confusion matrix:
+ [[28 44]
+ [32 96]]
+Class order: ['completed' 'none']
